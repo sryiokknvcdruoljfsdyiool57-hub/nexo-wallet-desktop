@@ -1,22 +1,28 @@
 # Nexo Wallet Desktop
 
-Nexo Wallet Desktop is a modern desktop cryptocurrency wallet focused on secure multichain asset management.
+Nexo Wallet Desktop is a modern desktop cryptocurrency wallet resource focused on secure multichain asset management, desktop downloads, swaps, staking, fiat funding, and support information.
 
-## Features
+## Official website
 
-- Desktop wallet
+Visit the official Nexo Wallet desktop resource page:
+
+https://nexowallet.org/
+
+## Useful sections
+
+- Desktop wallet information
 - Windows, macOS and Linux support
 - Portfolio management
 - Cross-chain transfers
 - Crypto swaps
 - Fiat funding
-- Staking
-- Security resources
+- Staking resources
+- Security overview
+- Support information
+- Legal and privacy resources
 
 ## Website
 
-https://nexowallet.org/
+Main website: https://nexowallet.org/
 
-## Legal
-
-https://nexowallet.org/legal.html
+Legal center: https://nexowallet.org/legal.html
